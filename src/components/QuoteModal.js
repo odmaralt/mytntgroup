@@ -66,7 +66,7 @@ export const QuoteModal = () => {
   return (
     <div>
       <div id="modalDiv">
-        <h3>Get a Quote Now!</h3>
+        <h3>Tell Us About Your Project</h3>
         <Form onSubmit={handleOnSubmit}>
           <Form.Field
             id="modalInputs"
@@ -110,13 +110,13 @@ export const QuoteModal = () => {
           />
           <Form.Field
             id="modalInputs"
-            control={Input}
+            control={TextArea}
             name="message"
-            style={{ width: "70%" }}
+            style={{ width: "70%"}}
             className="type"
             type={"tel"}
             required={true}
-            placeholder="Services needed:"
+            placeholder="Project Details:"
           />
           <BasicButtons />
         </Form>

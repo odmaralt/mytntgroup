@@ -1,9 +1,12 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap");
 #projectPage {
   width: 60vw;
   margin: auto;
   width: 48%;
+  
+
 }
+
 .each-slide-effect > div {
   display: flex;
   align-items: center;
@@ -12,25 +15,31 @@
   height: 430px;
   width: 100%;
 }
-#title {
+#titlePr {
   text-align: center;
-  font-size: 30px;
+  font-size: 28px;
   color: #131835;
-  font-weight: 500;
-  font-family: "Poppins", sans-serif;
-  padding: 50px 0px;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  padding: 120px 0px 0px;
+}
+.lastProject{
+  margin: 140px 0px 0px;
+  padding-bottom: 100px;
+
 }
 #slide2 {
   margin: 140px 0px;
+}#firstProject {
+  margin: 80px 0px 140px;
 }
 @media only screen and (max-width: 850px) {
   .each-slide-effect > div {
-    height: 260px;
+    height: 300px;
   }
 }
 @media only screen and (max-width: 600px) {
   #projectPage {
     width: 100%;
-    margin-top: 7vh;
   }
 }

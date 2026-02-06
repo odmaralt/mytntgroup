@@ -3,6 +3,8 @@ import "./ServicesPage.css";
 export const ServicesPage = () => {
   return (
     <div id="servicesDiv">
+            <h1 id="titleSer">SERVICES</h1>
+
       <div id="servDiv">
         <div>
           

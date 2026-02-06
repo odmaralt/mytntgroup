@@ -1,17 +1,26 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap");
 
 #servicesDiv {
   height: 100vh;
+  background-color: #F9F9F9;
 }
 #servDiv {
   display: flex;
+  background-color: #F9F9F9;
   justify-content: space-evenly;
 }
 #servDiv div {
   background-color: #131835;
   height: 70vh;
   width: 30vw;
-  margin-top: 12vh;
+}
+#titleSer {
+  text-align: center;
+  font-size: 28px;
+  color: #131835;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
+  padding: 120px 0px 0px;
 }
 #servDiv div h1 {
   color: white;
@@ -52,13 +61,14 @@
   width: 30vw;
   display: block;
   text-align: center;
+  padding-bottom: 58vh;
 }
 #submitQuote {
   color: white;
   background-color: #131835;
   width: 100px;
   height: 35px;
-  font-family: "Poppins", sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-weight: 500;
   font-size: 15px;
   border-style: none;
@@ -83,23 +93,58 @@
     width: 53vw;
   }
   #modalDiv {
-    width: 46vw;
+    width: 70%;
+   
+      padding-bottom: 38vh;
+    
   }
   #servicesDiv {
     padding-top: 15vh;
   }
+  #titleSer{
+    padding-top: 0px;
+  }
 }
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 1025px) {
+  #servDiv {
+    display: inline;
+  }
+  #servDiv div {
+    height: 26vh;
+    width: 100vw;
+    margin-top: 0px;
+  }
+  #servDiv div img {
+    width: 40vw;
+    float: right;
+    margin-top: -14vh;
+  }
+  #servDiv div p {
+    width: 53vw;
+    font-size: 18px;
+  }
   #modalDiv {
-    width: 78vw;
+    width: 70%;
+   
+      padding-bottom: 38vh;
+    
   }
   #servicesDiv {
-  margin-top: 30vh;
+    padding-top: 15vh;
   }
+  #titleSer{
+    padding-top: 0px;
+  }
+}
+@media only screen and (max-width: 600px) {
+
   #servDiv div p {
     padding: 0vh 3vw 0.5vh 3vw;
     font-size: 11px;
     line-height: 14px;
+  }
+  #servDiv div  {
+   margin-top: -1px;
   }
   #servDiv div h1 {
     font-size: 15px;
@@ -112,12 +157,20 @@
     float: right;
     height: 28vw;
     margin-top: -15vh;
+  }#modalDiv {
+   
+      padding-bottom: 44vh;
+    
   }
 }
-@media only screen and (max-width: 380px) {
+@media only screen and (max-width: 390px) {
   #servDiv div img {
     margin-top: -20vh;
   } #servDiv div {
     height: 32vh;
-  }
+  }#modalDiv {
+   
+    padding-bottom: 48vh;
+  
+}
 }

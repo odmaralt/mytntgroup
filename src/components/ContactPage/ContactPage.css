@@ -1,7 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap");
 * {
-  padding: 0;
-  margin: 0;
+  padding: 0px;
+  margin: 0px;
 }
 
 #container {
@@ -9,14 +9,14 @@
   background-size: cover;
   align-items: center;
   height: 100vh;
-  background-color: white;
+  background-color: #F9F9F9;
   justify-content: center;
 }
 #box {
   justify-content: center;
   align-items: center;
   text-align: center;
-  margin: 20px 200px 0px 200px;
+  margin: 0px 200px 0px 200px;
 }
 
 .type {
@@ -28,8 +28,8 @@
 #contactTitle {
   text-align: center;
   color: #131835;
-  font-weight: 500;
-  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
   font-size: 26px;
   padding-top: 140px;
   margin-top: 0px;
@@ -90,8 +90,8 @@
   background-color: #131835;
   width: 180px;
   height: 45px;
-  font-weight: 500;
-  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
   font-size: 15px;
   border-style: none;
   margin-top: 10px;
@@ -100,7 +100,7 @@
   margin-right: auto;
 }
 #submit:hover {
-  background-color: rgb(216, 216, 216);
+  background-color: #3e4670;
 }
 #bt {
   display: flex;
@@ -114,11 +114,32 @@
 
 @media only screen and (max-width: 850px) {
   #container {
-    height: 75vh;
+    height: 100vh;
+   padding-top: 15vh;
+  }
+  #box div {
+    width: 50vw;
   }
   #box {
     margin: 20px 20px 0px 20px;
   }
+  #contactTitle {
+  
+  font-size: 32px;}
+}@media only screen and (max-width: 1025px) {
+  #container {
+    height: 100vh;
+   padding-top: 15vh;
+  }
+  #box div {
+    width: 50vw;
+  }
+  #box {
+    margin: 20px 20px 0px 20px;
+  }
+  #contactTitle {
+  
+  font-size: 32px;}
 }
 @media only screen and (max-width: 600px) {
   #box div {
@@ -127,6 +148,7 @@
     margin-right: auto;
   }
   #container {
-    height: 75vh;
+    height: 90vh;
+    padding-top: 10vh;
   }
 }

@@ -1,62 +1,46 @@
-import React from "react";
-// import Logo from "../Logo";
-import { Stack, Button } from "@mui/material/";
-import { useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { QuoteModal } from "../QuoteModal";
-import Box from "@mui/material/Box";
-import Typography from "@mui/material/Typography";
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import { Stack, Button } from "@mui/material";
 import Modal from "@mui/material/Modal";
-
-// import { auth } from "../firebase";
+import { QuoteModal } from "../QuoteModal";
 import "./NavBar.css";
+
 const NavBar = () => {
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = useState(false);
+
   const handleOpen = () => setOpen(true);
   const handleClose = () => setOpen(false);
 
-  function QuoteButton() {
-    return (
-      <Stack spacing={2} direction="row">
-        <Button
-          onClick={handleOpen}
-          id="buttonQuote"
-          size="large"
-          variant="contained"
-        >
-          Get quote!
-        </Button>
-      </Stack>
-    );
-  }
-  const navigate = useNavigate();
-
-  const handleClickHomeLink = () => {
-    navigate("/");
-  };
-
-  // const handleClickContactLink = () => {
-  //   navigate("/contact");
-  // };
   return (
     <div className="navBar">
-      {" "}
-      {/* <Logo /> */}
+      {/* Navigation Links */}
       <div id="navItems">
-        <a id="homeHeader" className="active" href="#landingPage">
-          Home
-        </a>
-        <a href="#servicesDiv">Services</a>
-        <a href="#projectPage">Projects</a>
-        <a href="#contactTitle">Contact</a>
+        <Link id="homeHeader" className="active" to="/">Home</Link>
+        <Link to="/services">Services</Link>
+        <Link to="/projects">Projects</Link>
+        <Link to="/contact">Contact</Link>
       </div>
+
+      {/* Contact Modal Button */}
       <div id="quoteDiv">
-        <QuoteButton />
+        <Stack spacing={2} direction="row">
+          <Button
+            onClick={handleOpen}
+            id="buttonQuote"
+            size="large"
+            variant="contained"
+          >
+            {/* CONTACT US */}
+          </Button>
+        </Stack>
       </div>
+
+      {/* Modal */}
       <Modal open={open} onClose={handleClose}>
         <QuoteModal />
       </Modal>
     </div>
   );
 };
+
 export default NavBar;

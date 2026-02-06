@@ -1,27 +1,30 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap");
 #firstPage {
   background-image: url("../../assets//image13.jpeg");
   background-size: cover;
   background-repeat: no-repeat;
   width: 50vw;
   height: 70vh;
-  background-color: #fdfdfd;
+  background-color: #F9F9F9;
   background-position-y: center;
   background-position: center;
-  margin-bottom: 15vh;
+  margin-bottom: 15vh; 
+
 }
 #landingPage {
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat", sans-serif;
   padding-top: 10vh;
   height: 100vh;
+  background-color: #F9F9F9;
+  padding-bottom: 30vh;
 }
 
 #header {
   font-size: 36px;
   color: #ffffff;
   padding: 100px 0px 0px 0px;
-  font-weight: 500;
-  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-family: "Montserrat", sans-serif;
 }
 #imgDiv {
   background-color: #1b2028;
@@ -42,18 +45,20 @@
 }
 #buttonHome {
   color: #1b2028;
-  font-family: "Poppins", sans-serif;
+  font-family: "Montserrat", sans-serif;
 
-  font-weight: 500;
+  font-weight: 600;
   background-color: white;
 }
 p {
-  font-family: "Poppins";
+  font-family: "Open Sans";
 }
 a {
   color: #4d3e41;
   text-decoration: none;
-  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+
+  font-family: "Montserrat", sans-serif;
 }
 #buttonHome:hover {
   background-color: rgb(216, 216, 216);
@@ -71,19 +76,44 @@ a {
   #landingPage {
     padding-top: 10vh;
   }
+}@media only screen and (max-width: 1025px) {
+  #imgDiv {
+    left: 0%;
+    width: 100vw;
+    top: 34vh;
+  }
+  #firstPage {
+    height: 35vh;
+    width: 100vw;
+  }
+  #landingPage {
+    padding-top: 10vh;
+  }#imgDiv p {
+    font-size: 20px
+  }
 }
 @media only screen and (max-width: 600px) {
   #landingPage {
-    padding-top: 6vh;
+    /* padding-top: 6vh; */
   }
   #imgDiv {
-    top: 44vh;
-    height: 70%;
+    /* top: 44vh; */
+    height: 105%;
+    
+  }
+  #header{
+    padding-top: 20px;
+    font-size: 20px;
+
+  }
+  #imgDiv p {
+    font-size: 14px;
+    padding-bottom: 0px;
   }
 }
 @media only screen and (max-width: 400px) {
   #landingPage {
-    padding-top: 5vh;
+    /* padding-top: 5vh; */
   }
   #firstPage {
     margin: 0px 0px;

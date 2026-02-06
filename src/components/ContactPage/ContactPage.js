@@ -52,7 +52,7 @@ export const ContactPage = () => {
     <div>
       <div id="container">
         <div id="box">
-          <p id="contactTitle">Contact Us</p>
+          <p id="contactTitle">CONTACT US</p>
           <div >
             <Form
               onSubmit={handleOnSubmit}
